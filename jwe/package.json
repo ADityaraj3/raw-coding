@@ -1,0 +1,22 @@
+{
+  "name": "jwe",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@noble/ciphers": "^2.2.0",
+    "@noble/curves": "^2.2.0",
+    "@noble/hashes": "^2.2.0",
+    "base64url": "^3.0.1",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.4.2",
+    "jose": "^6.2.3",
+    "node-jose": "^2.2.0"
+  }
+}
